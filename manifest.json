@@ -3,7 +3,7 @@
   "name": "Яндекс Поиск по картинке",
   "version": "1.1.0",
   "description": "Поиск в Яндексе по загруженной картинке или ссылке.",
-  "browser_specific_settings": {"gecko": {"id": "yandex-image-search@arena.local", "strict_min_version": "128.0", "data_collection_permissions": {"required": ["none"]}}},
+  "browser_specific_settings": {"gecko": {"id": "yandex-image-search@arena.local", "strict_min_version": "140.0", "data_collection_permissions": {"required": ["none"]}}},
   "permissions": ["tabs"],
   "host_permissions": ["https://yandex.com/*", "https://ya.ru/*"],
   "action": {"default_title": "Поиск по картинке в Яндексе", "default_popup": "popup.html", "default_icon": "icon.svg"},
